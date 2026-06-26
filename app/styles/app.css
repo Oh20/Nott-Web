@@ -94,11 +94,23 @@ img {
 }
 
 @keyframes nott-shimmer {
-  0% {
+  0%,
+  100% {
     background-position: 0% 50%;
   }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Respiração suave do brilho — evita o efeito "rígido"/mecânico */
+@keyframes nott-accent-glow {
+  0%,
   100% {
-    background-position: 200% 50%;
+    filter: brightness(0.97);
+  }
+  50% {
+    filter: brightness(1.12);
   }
 }
 
@@ -109,7 +121,9 @@ img {
   background-clip: text;
   -webkit-text-fill-color: transparent;
   color: transparent;
-  animation: nott-shimmer 7s linear infinite;
+  animation:
+    nott-shimmer 9s ease-in-out infinite,
+    nott-accent-glow 6s ease-in-out infinite;
 }
 
 /*
@@ -252,18 +266,21 @@ img {
 
 .starfield__shooting {
   position: absolute;
-  top: 22%;
-  left: 58%;
-  width: 110px;
+  top: 12%;
+  left: 74%;
+  width: 150px;
   height: 1px;
+  /* cauda (transparente) atrás, cabeça (brilho) na frente do movimento */
   background: linear-gradient(
     90deg,
-    rgba(255, 255, 255, 0.85),
-    rgba(255, 255, 255, 0)
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.5) 70%,
+    rgba(255, 255, 255, 0.95) 100%
   );
-  transform: rotate(16deg);
+  /* o translateX corre ao longo do eixo já rotacionado → física correta */
+  transform: rotate(135deg) translateX(0);
   opacity: 0;
-  animation: nott-shoot 13s ease-in infinite;
+  animation: nott-shoot 14s ease-in infinite;
 }
 
 @keyframes nott-drift {
@@ -299,16 +316,22 @@ img {
 
 @keyframes nott-shoot {
   0%,
-  94% {
+  90% {
     opacity: 0;
-    transform: translate(0, 0) rotate(16deg);
+    transform: rotate(135deg) translateX(0);
+  }
+  92% {
+    opacity: 0;
   }
   95% {
     opacity: 1;
   }
+  99% {
+    opacity: 0.85;
+  }
   100% {
     opacity: 0;
-    transform: translate(-360px, 110px) rotate(16deg);
+    transform: rotate(135deg) translateX(460px);
   }
 }
 
