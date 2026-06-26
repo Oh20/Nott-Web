@@ -1,0 +1,37 @@
+/**
+ * Configure Tailwind v4 in this file using CSS variables and directives:
+ * https://tailwindcss.com/docs/v4-beta#css-first-configuration
+ *
+ * Nótt — Perfumaria. Sistema de identidade visual oficial:
+ * "Toda história começa no escuro." Preto profundo + um toque de metal
+ * (prata gelada OU dourado lunar). Cormorant Garamond / Jost / Space Mono.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@200;300;400;500&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Space+Mono:wght@400;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  /* Tipografia */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+  --font-fashion: 'Bodoni Moda', Georgia, serif;
+
+  /* Base — escuro */
+  --color-breu: #0a0a0c;
+  --color-noite: #14151a;
+  --color-carbon: #0d0e12;
+  --color-card: #0c0d11;
+  --color-fumo: #8a8d94;
+  --color-bruma: #eceae4;
+
+  /* Texto */
+  --color-ink-soft: #b8b6af;
+  --color-ink-mute: #9a988f;
+  --color-ink-faint: #7e818a;
+  --color-ink-dim: #5c5f66;
+
+  /* Metais */
+  --color-prata: #c3c9d0;
+  --color-dourado: #c6a867;
+}
