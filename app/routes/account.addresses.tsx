@@ -28,7 +28,7 @@ export type ActionResponse = {
 };
 
 export const meta: Route.MetaFunction = () => {
-  return [{title: 'Addresses'}];
+  return [{title: 'Endereços'}];
 };
 
 export async function loader({context}: Route.LoaderArgs) {

@@ -137,7 +137,7 @@ function RecommendedProducts({
         <span>Seleção</span>
       </div>
       <h2 id="recommended-products">Despertam no escuro.</h2>
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<div>Carregando...</div>}>
         <Await resolve={products}>
           {(response) => (
             <div className="recommended-products-grid">

@@ -30,7 +30,7 @@ type OrdersLoaderData = {
 };
 
 export const meta: Route.MetaFunction = () => {
-  return [{title: 'Orders'}];
+  return [{title: 'Pedidos'}];
 };
 
 export async function loader({request, context}: Route.LoaderArgs) {

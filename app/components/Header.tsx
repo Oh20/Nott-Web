@@ -65,7 +65,7 @@ export function HeaderMenu({
           style={activeLinkStyle}
           to="/"
         >
-          Home
+          Início
         </NavLink>
       )}
       {(menu || FALLBACK_HEADER_MENU).items.map((item) => {
@@ -104,9 +104,9 @@ function HeaderCtas({
     <nav className="header-ctas" role="navigation">
       <HeaderMenuMobileToggle />
       <NavLink prefetch="intent" to="/account" style={activeLinkStyle}>
-        <Suspense fallback="Sign in">
-          <Await resolve={isLoggedIn} errorElement="Sign in">
-            {(isLoggedIn) => (isLoggedIn ? 'Account' : 'Sign in')}
+        <Suspense fallback="Entrar">
+          <Await resolve={isLoggedIn} errorElement="Entrar">
+            {(isLoggedIn) => (isLoggedIn ? 'Conta' : 'Entrar')}
           </Await>
         </Suspense>
       </NavLink>
@@ -132,7 +132,7 @@ function SearchToggle() {
   const {open} = useAside();
   return (
     <button className="reset" onClick={() => open('search')}>
-      Search
+      Buscar
     </button>
   );
 }
@@ -155,7 +155,7 @@ function CartBadge({count}: {count: number}) {
         } as CartViewPayload);
       }}
     >
-      Cart <span aria-label={`(items: ${count})`}>{count}</span>
+      Sacola <span aria-label={`(itens: ${count})`}>{count}</span>
     </a>
   );
 }

@@ -26,10 +26,10 @@ export function PaginatedResourceSection<NodesType>({
           <div>
             <PreviousLink>
               {isLoading ? (
-                'Loading...'
+                'Carregando...'
               ) : (
                 <span>
-                  <span aria-hidden="true">↑</span> Load previous
+                  <span aria-hidden="true">↑</span> Carregar anteriores
                 </span>
               )}
             </PreviousLink>
@@ -46,10 +46,10 @@ export function PaginatedResourceSection<NodesType>({
             )}
             <NextLink>
               {isLoading ? (
-                'Loading...'
+                'Carregando...'
               ) : (
                 <span>
-                  Load more <span aria-hidden="true">↓</span>
+                  Carregar mais <span aria-hidden="true">↓</span>
                 </span>
               )}
             </NextLink>
