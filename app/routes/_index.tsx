@@ -81,9 +81,6 @@ export default function Homepage() {
 function Hero() {
   return (
     <section className="nott-hero" aria-label="Nótt Perfumaria">
-      <span className="nott-hero__eyebrow">
-        Mitologia Nórdica · Origem · Mistério
-      </span>
       <h1 className="nott-hero__title">
         <Wordmark />
       </h1>
