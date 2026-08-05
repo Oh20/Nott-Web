@@ -56,6 +56,16 @@ Gera uma URL `https://<algo>.trycloudflare.com`. É **efêmero**: cai ao fechar 
 máquina/processo e a URL muda. O host do túnel já está liberado em
 `vite.config.ts` (`allowedHosts` inclui `.trycloudflare.com`).
 
+**Alternativa (se o `trycloudflare.com` estiver instável):** `localtunnel`.
+
+```bash
+npx localtunnel --port 3000
+```
+
+Gera `https://<algo>.loca.lt` (host já liberado no `allowedHosts`). Na 1ª visita
+pelo navegador ele pede uma senha = o **IP público** da máquina
+(veja em `https://loca.lt/mytunnelpassword`).
+
 ---
 
 ## 4. Entrega ao cliente (Shopify Partners)
